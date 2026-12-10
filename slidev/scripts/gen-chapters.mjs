@@ -125,11 +125,6 @@ const chapters = [
   },
 ]
 
-/** 目录页额外收录的前置章节（正文在 docs/4.md） */
-const extraChapters = [
-  { title: '第3章 沥青取样与试样准备', standards: 1 },
-]
-
 const TODO = '<!-- 待补：目的与适用范围 / 仪器设备 / 试验步骤 / 结果计算与判定 -->'
 
 for (const ch of chapters) {
@@ -138,12 +133,7 @@ for (const ch of chapters) {
   // 1) 章节封面
   lines.push('---', 'layout: section', 'class: text-center', '---', '', `# ${ch.title}`, '', ch.subtitle, '')
 
-  // 2) 本章标准清单
-  lines.push('---', 'layout: default', '---', '', '## 本章标准清单', '', '| 标准号 | 标准名称 |', '| --- | --- |')
-  for (const [no, name] of ch.standards) lines.push(`| ${no} | ${name} |`)
-  lines.push('')
-
-  // 3) 各标准占位页
+  // 2) 各标准占位页
   for (const [no, name] of ch.standards) {
     lines.push('---', 'layout: default', '---', '', `## ${no} ${name}`, '', TODO, '')
   }
@@ -155,37 +145,22 @@ for (const ch of chapters) {
 }
 
 /* ---------- 目录页 ---------- */
+// 目录由 slidev 原生 <Toc> 组件从各页标题自动收集，无需生成。
 
-// 汇总所有目录条目
-const tocEntries = [
-  ...extraChapters.map(c => ({ no: c.title.split(' ')[0], title: c.title.split(' ').slice(1).join(' '), count: c.standards })),
-  ...chapters.map(c => ({
-    no: c.title.split(' ')[0],
-    title: c.title.split(' ').slice(1).join(' '),
-    count: c.standards.length,
-  })),
+const tocLines = [
+  '---',
+  'layout: default',
+  'hideInToc: true',
+  '---',
+  '',
+  '# 目录',
+  '',
+  '<!-- 原生 Toc 组件：自动收集各章标题，columns 用 CSS column-count 自动分列 -->',
+  '<Toc columns="2" maxDepth="1" />',
+  '',
 ]
-
-// 列数按条目数自适应：每列最多 8 行，超出则加列
-const PER_COL = 8
-const cols = Math.max(2, Math.ceil(tocEntries.length / PER_COL))
-
-const tocLines = []
-tocLines.push('---', 'layout: default', '---', '', '# 目录', '', `<div class="toc-grid" style="--toc-cols: ${cols}">`, '')
-for (const e of tocEntries) {
-  tocLines.push(
-    '<div class="toc-item">',
-    `  <span class="toc-no">${e.no}</span>`,
-    `  <span class="toc-title">${e.title}</span>`,
-    `  <span class="toc-count">${e.count} 项</span>`,
-    '</div>',
-    '',
-  )
-}
-tocLines.push('</div>', '')
-tocLines.push(`<!-- 共 ${tocEntries.length} 章，${cols} 列排布 -->`, '')
 
 const tocPath = join(root, 'docs', 'toc.md')
 mkdirSync(dirname(tocPath), { recursive: true })
 writeFileSync(tocPath, tocLines.join('\n'), 'utf8')
-console.log(`生成 toc.md  (${tocEntries.length} 章，${cols} 列)`)
+console.log('生成 toc.md  (原生 <Toc columns="2" maxDepth="1" />)')

@@ -14,6 +14,7 @@ duration: 90min
 ---
 layout: cover
 class: text-center
+hideInToc: true
 ---
 
 # 沥青及沥青混合料试验标准
@@ -26,6 +27,7 @@ JTG E20 规程 · T 0601 ~ T 0735 系列标准
 
 ---
 src: ./docs/toc.md
+hideInToc: true
 ---
 
 <!--
@@ -98,6 +100,7 @@ src: ./docs/chapters/ch27.md
 
 ---
 layout: center
+hideInToc: true
 ---
 
 # 谢谢
