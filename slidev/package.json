@@ -1,0 +1,22 @@
+{
+  "name": "slidev",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-bricks": "^0.25.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "slidev-theme-cobalt": "^0.4.0",
+    "slidev-theme-trustedai": "^1.0.0",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "unplugin-auto-import": "^21.1.0"
+  }
+}
