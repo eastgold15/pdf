@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 生成 docs/chapters/chXX.md 骨架
+// 生成 docs/chapters/chXX.md 骨架 与 docs/toc.md 目录页
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -125,6 +125,11 @@ const chapters = [
   },
 ]
 
+/** 目录页额外收录的前置章节（正文在 docs/4.md） */
+const extraChapters = [
+  { title: '第3章 沥青取样与试样准备', standards: 1 },
+]
+
 const TODO = '<!-- 待补：目的与适用范围 / 仪器设备 / 试验步骤 / 结果计算与判定 -->'
 
 for (const ch of chapters) {
@@ -148,3 +153,39 @@ for (const ch of chapters) {
   writeFileSync(target, lines.join('\n'), 'utf8')
   console.log(`生成 ${ch.file}.md  (${ch.standards.length} 项标准)`)
 }
+
+/* ---------- 目录页 ---------- */
+
+// 汇总所有目录条目
+const tocEntries = [
+  ...extraChapters.map(c => ({ no: c.title.split(' ')[0], title: c.title.split(' ').slice(1).join(' '), count: c.standards })),
+  ...chapters.map(c => ({
+    no: c.title.split(' ')[0],
+    title: c.title.split(' ').slice(1).join(' '),
+    count: c.standards.length,
+  })),
+]
+
+// 列数按条目数自适应：每列最多 8 行，超出则加列
+const PER_COL = 8
+const cols = Math.max(2, Math.ceil(tocEntries.length / PER_COL))
+
+const tocLines = []
+tocLines.push('---', 'layout: default', '---', '', '# 目录', '', `<div class="toc-grid" style="--toc-cols: ${cols}">`, '')
+for (const e of tocEntries) {
+  tocLines.push(
+    '<div class="toc-item">',
+    `  <span class="toc-no">${e.no}</span>`,
+    `  <span class="toc-title">${e.title}</span>`,
+    `  <span class="toc-count">${e.count} 项</span>`,
+    '</div>',
+    '',
+  )
+}
+tocLines.push('</div>', '')
+tocLines.push(`<!-- 共 ${tocEntries.length} 章，${cols} 列排布 -->`, '')
+
+const tocPath = join(root, 'docs', 'toc.md')
+mkdirSync(dirname(tocPath), { recursive: true })
+writeFileSync(tocPath, tocLines.join('\n'), 'utf8')
+console.log(`生成 toc.md  (${tocEntries.length} 章，${cols} 列)`)
