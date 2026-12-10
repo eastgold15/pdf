@@ -1,0 +1,149 @@
+{
+  "4": {
+    "chapter": 4,
+    "start": 40,
+    "end": 52,
+    "count": 13,
+    "standards": [
+      "T 0603"
+    ]
+  },
+  "5": {
+    "chapter": 5,
+    "start": 53,
+    "end": 67,
+    "count": 15,
+    "standards": [
+      "T 0604",
+      "T 0605",
+      "T 0606"
+    ]
+  },
+  "7": {
+    "chapter": 7,
+    "start": 117,
+    "end": 141,
+    "count": 25,
+    "standards": [
+      "T 0609",
+      "T 0610"
+    ]
+  },
+  "8": {
+    "chapter": 8,
+    "start": 142,
+    "end": 167,
+    "count": 26,
+    "standards": [
+      "T 0620"
+    ]
+  },
+  "9": {
+    "chapter": 9,
+    "start": 168,
+    "end": 177,
+    "count": 10,
+    "standards": [
+      "T 0662"
+    ]
+  },
+  "11": {
+    "chapter": 11,
+    "start": 210,
+    "end": 217,
+    "count": 8,
+    "standards": [
+      "T 0611"
+    ]
+  },
+  "12": {
+    "chapter": 12,
+    "start": 218,
+    "end": 224,
+    "count": 7,
+    "standards": [
+      "T 0616"
+    ]
+  },
+  "14": {
+    "chapter": 14,
+    "start": 234,
+    "end": 253,
+    "count": 20,
+    "standards": [
+      "T 0621"
+    ]
+  },
+  "15": {
+    "chapter": 15,
+    "start": 254,
+    "end": 312,
+    "count": 59,
+    "standards": [
+      "T 0622",
+      "T 0651",
+      "T 0655",
+      "T 0652",
+      "T 0653",
+      "T 0654",
+      "T 0658"
+    ]
+  },
+  "19": {
+    "chapter": 19,
+    "start": 337,
+    "end": 356,
+    "count": 20,
+    "standards": [
+      "T 0702",
+      "T 0703"
+    ]
+  },
+  "20": {
+    "chapter": 20,
+    "start": 357,
+    "end": 383,
+    "count": 27,
+    "standards": [
+      "T 0711"
+    ]
+  },
+  "21": {
+    "chapter": 21,
+    "start": 384,
+    "end": 452,
+    "count": 69,
+    "standards": [
+      "T 0709",
+      "T 0710"
+    ]
+  },
+  "24": {
+    "chapter": 24,
+    "start": 453,
+    "end": 467,
+    "count": 15,
+    "standards": [
+      "T 0719"
+    ]
+  },
+  "26": {
+    "chapter": 26,
+    "start": 480,
+    "end": 491,
+    "count": 12,
+    "standards": [
+      "T 0730"
+    ]
+  },
+  "27": {
+    "chapter": 27,
+    "start": 492,
+    "end": 526,
+    "count": 35,
+    "standards": [
+      "T 0735",
+      "T 0722"
+    ]
+  }
+}

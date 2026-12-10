@@ -1,0 +1,164 @@
+[
+  {
+    "chapter": 2,
+    "start": 14,
+    "end": 18,
+    "count": 5
+  },
+  {
+    "chapter": 3,
+    "start": 19,
+    "end": 39,
+    "count": 21
+  },
+  {
+    "chapter": 4,
+    "start": 40,
+    "end": 52,
+    "count": 13
+  },
+  {
+    "chapter": 5,
+    "start": 53,
+    "end": 67,
+    "count": 15
+  },
+  {
+    "chapter": 6,
+    "start": 68,
+    "end": 116,
+    "count": 49
+  },
+  {
+    "chapter": 7,
+    "start": 117,
+    "end": 141,
+    "count": 25
+  },
+  {
+    "chapter": 8,
+    "start": 142,
+    "end": 167,
+    "count": 26
+  },
+  {
+    "chapter": 9,
+    "start": 168,
+    "end": 177,
+    "count": 10
+  },
+  {
+    "chapter": 10,
+    "start": 178,
+    "end": 209,
+    "count": 32
+  },
+  {
+    "chapter": 11,
+    "start": 210,
+    "end": 217,
+    "count": 8
+  },
+  {
+    "chapter": 12,
+    "start": 218,
+    "end": 224,
+    "count": 7
+  },
+  {
+    "chapter": 13,
+    "start": 225,
+    "end": 233,
+    "count": 9
+  },
+  {
+    "chapter": 14,
+    "start": 234,
+    "end": 253,
+    "count": 20
+  },
+  {
+    "chapter": 15,
+    "start": 254,
+    "end": 312,
+    "count": 59
+  },
+  {
+    "chapter": 16,
+    "start": 313,
+    "end": 317,
+    "count": 5
+  },
+  {
+    "chapter": 17,
+    "start": 318,
+    "end": 336,
+    "count": 19
+  },
+  {
+    "chapter": 19,
+    "start": 337,
+    "end": 356,
+    "count": 20
+  },
+  {
+    "chapter": 20,
+    "start": 357,
+    "end": 383,
+    "count": 27
+  },
+  {
+    "chapter": 21,
+    "start": 384,
+    "end": 452,
+    "count": 69
+  },
+  {
+    "chapter": 24,
+    "start": 453,
+    "end": 467,
+    "count": 15
+  },
+  {
+    "chapter": 25,
+    "start": 468,
+    "end": 479,
+    "count": 12
+  },
+  {
+    "chapter": 26,
+    "start": 480,
+    "end": 491,
+    "count": 12
+  },
+  {
+    "chapter": 27,
+    "start": 492,
+    "end": 526,
+    "count": 35
+  },
+  {
+    "chapter": 28,
+    "start": 527,
+    "end": 540,
+    "count": 14
+  },
+  {
+    "chapter": 29,
+    "start": 541,
+    "end": 546,
+    "count": 6
+  },
+  {
+    "chapter": 30,
+    "start": 547,
+    "end": 551,
+    "count": 5
+  },
+  {
+    "chapter": 31,
+    "start": 552,
+    "end": 623,
+    "count": 72
+  }
+]
